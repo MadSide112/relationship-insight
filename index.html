@@ -3,100 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F7F6F2">
+  <meta name="theme-color" content="#000000">
   <meta name="description" content="Пространство для честного разговора и исследования взаимопонимания в паре.">
   <title>Relationship Insight — лучше понимать друг друга</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://cdn.sceneai.art" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=wave-1">
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar">
-      <a class="brand" href="#" id="brand-home" aria-label="На главную"><span class="brand-mark">r.</span><span>relationship insight</span></a>
-      <span class="privacy"><span class="privacy-dot"></span> Ответы хранятся только на этом устройстве</span>
-    </header>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <div class="scene" aria-hidden="true">
+    <video class="scene-video is-active" muted playsinline preload="auto" tabindex="-1"><source src="https://cdn.sceneai.art/Hero%20Section%20Video/5a6cf9a9-9f93-4e44-88f3-cf666065daf7.mp4" type="video/mp4"></video>
+    <video class="scene-video" muted playsinline preload="auto" tabindex="-1"><source src="https://cdn.sceneai.art/Hero%20Section%20Video/5a6cf9a9-9f93-4e44-88f3-cf666065daf7.mp4" type="video/mp4"></video>
+    <div class="scene-overlay"></div>
+    <div class="scene-vignette"></div>
+  </div>
 
-    <section id="home-screen" class="screen hero">
-      <div class="eyebrow">40 вопросов · письменные ответы · без оценок</div>
-      <h1>Лучше понимать<br><em>друг друга.</em></h1>
-      <p class="lead">Это пространство для двух людей, которые хотят внимательнее исследовать свои отношения: желания, близость, ожидания, раздражение и общее будущее.</p>
-      <div class="notice">
-        <strong>Перед началом</strong>
-        <p>Вопросы затрагивают личные и интимные темы. Отвечай настолько подробно, насколько комфортно. Любой вопрос можно пропустить или оставить пустым. Здесь нет правильных ответов и баллов.</p>
+  <header class="topbar">
+    <div class="header-inner">
+      <a class="brand" href="#home-screen" id="brand-home" aria-label="Relationship Insight — на главную"><span class="brand-mark" aria-hidden="true"><span></span></span><span>relationship <span class="brand-light">insight</span></span></a>
+      <nav class="nav-glass" id="primary-navigation" aria-label="Основная навигация">
+        <a class="nav-link is-active" href="#home-screen" data-home-target="home-screen">Главная</a>
+        <a class="nav-link" href="#how-it-works" data-home-target="how-it-works">Как это работает</a>
+        <a class="nav-link" href="#privacy-details" data-home-target="privacy-details">О данных</a>
+      </nav>
+      <div class="header-actions"><span class="privacy"><span class="privacy-dot" aria-hidden="true"></span>Ответы только на устройстве</span><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span></button></div>
+    </div>
+  </header>
+
+  <main class="shell" id="main-content">
+    <section id="home-screen" class="screen home-screen">
+      <div class="hero">
+        <div class="eyebrow hero-badge"><span class="badge-spark" aria-hidden="true">✦</span>40 вопросов для вас двоих · персональный разбор</div>
+        <h1><span class="heading-light">Лучше понимать</span><em>друг друга.</em></h1>
+        <p class="lead">Это личное пространство для вас двоих: чтобы внимательнее исследовать желания, близость, ожидания, раздражение и общее будущее.</p>
+        <div class="actions">
+          <button class="button primary hero-primary" id="start-a">Начать как участник A <span class="arrow-circle" aria-hidden="true">↗</span></button>
+          <button class="button secondary" id="start-b">Начать как участник B <span aria-hidden="true">↗</span></button>
+        </div>
+        <button class="text-button import-link" id="import-open">Объединить два результата <span aria-hidden="true">↗</span></button>
       </div>
-      <div class="steps">
-        <div><span>01</span><strong>Каждый отвечает отдельно</strong><small>На своём устройстве, выбрав участника A или B.</small></div>
-        <div><span>02</span><strong>Сохраните результаты</strong><small>Скачайте JSON-файл с ответами каждого участника.</small></div>
-        <div><span>03</span><strong>Объедините ответы</strong><small>Загрузите оба файла ниже и получите запрос для совместного анализа в ChatGPT.</small></div>
+
+      <div class="home-details">
+        <div class="section-caption" id="how-it-works"><span class="eyebrow">ПРОСТОЕ НАЧАЛО</span><h2>Ваш разговор начинается здесь.</h2></div>
+        <div class="steps">
+          <div><span class="step-number">01</span><strong>Каждый отвечает отдельно</strong><small>На своём устройстве, выбрав участника A или B.</small></div>
+          <div><span class="step-number">02</span><strong>Передайте ответы</strong><small>Скопируйте ответы в текстовом формате и отправьте их второму участнику.</small></div>
+          <div><span class="step-number">03</span><strong>Сопоставьте взгляды</strong><small>Вставьте ответы обоих участников и получите промпт для анализа в ChatGPT.</small></div>
+        </div>
+        <div class="notice" id="privacy-details"><span class="notice-mark" aria-hidden="true">✧</span><div><strong>Перед началом</strong><p>Вопросы затрагивают личные и интимные темы. Отвечай настолько подробно, насколько комфортно для тебя. Для вопросов о настоящем ориентируйся на последние пару месяцев или на всё время отношений, если они начались недавно. Помогают конкретные примеры. В ответах о партнёре отделяй то, что вы обсуждали, от своих предположений. «Не знаю» и «меня всё устраивает» — полноценные ответы. На каждый вопрос нужен ответ: текст или, если есть шкала, выбранное значение. Пробелы не считаются ответом. Здесь нет правильных ответов. Итоговый анализ поможет сопоставить ваши взгляды. Обсуждайте ответы в своём темпе; ответ о желании — приглашение к разговору, а не обязательство его исполнить.</p><p class="notice-privacy">Ответы хранятся только на этом устройстве. Текст ответов для совместного анализа ты передаёшь самостоятельно.</p></div></div>
       </div>
-      <div class="actions">
-        <button class="button primary" id="start-a">Начать как участник A <span>→</span></button>
-        <button class="button secondary" id="start-b">Начать как участник B</button>
-        <button class="button secondary" id="import-open">Объединить два результата</button>
-      </div>
-      <p class="micro">Не используем аккаунты, сервер или API. Не вводи в ответы данные, которыми не хочешь делиться с партнёром.</p>
     </section>
 
-    <section id="survey-screen" class="screen hidden">
-      <div class="survey-head">
-        <button class="text-button" id="exit-survey">← На главную</button>
-        <span class="participant-tag" id="participant-tag">Участник A</span>
+    <section id="survey-screen" class="screen hidden survey-screen">
+      <div class="survey-head"><button class="text-button" id="exit-survey">← На главную</button><span class="participant-tag" id="participant-tag">Участник A</span></div>
+      <div class="progress-meta"><span id="section-name">Интимность, влечение и близость</span><span id="progress-count">Отвечено 0 из 40</span></div>
+      <div class="progress-track" id="survey-progress" role="progressbar" aria-label="Прогресс ответов" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0">
+        <svg class="progress-wave" viewBox="0 0 800 64" preserveAspectRatio="none" aria-hidden="true"><path id="progress-path" d="M20 32 C50 12 90 12 120 32 S190 52 220 32 S290 12 320 32 S390 52 420 32 S490 12 520 32 S590 52 620 32 S690 12 720 32 S760 52 780 32" /></svg>
+        <span class="progress-orb" id="progress-orb" aria-hidden="true"></span>
       </div>
-      <div class="progress-meta"><span id="section-name">Интимность, влечение и близость</span><span id="progress-count">1 из 40</span></div>
-      <div class="progress-track"><div id="progress-fill"></div></div>
       <article class="question-card">
         <div class="question-kicker" id="question-kicker">ВОПРОС 01</div>
         <h2 id="question-text"></h2>
         <p class="focus-hint" id="focus-hint"></p>
-        <label class="sr-only" for="answer-input">Твой ответ</label>
-        <textarea id="answer-input" rows="7" placeholder="Напиши всё, что считаешь важным…"></textarea>
+        <fieldset class="answer-scale hidden" id="answer-scale" aria-describedby="scale-help answer-error">
+          <legend id="scale-statement"></legend>
+          <p class="scale-help" id="scale-help">Насколько это про тебя? Выбери значение от −3 до +3 или напиши текстовый ответ ниже.</p>
+          <div class="scale-options" id="scale-options"></div>
+          <div class="scale-captions" aria-hidden="true"><span>Совсем не про меня</span><span>И да, и нет</span><span>Полностью про меня</span></div>
+          <div class="scale-footer"><span id="scale-selection" role="status" aria-live="polite">Значение не выбрано</span><button class="text-button" type="button" id="clear-scale" disabled>Сбросить выбор</button></div>
+        </fieldset>
+        <label class="sr-only" for="answer-input" id="answer-label">Твой ответ</label>
+        <textarea id="answer-input" rows="7" aria-describedby="answer-error" placeholder="Напиши всё, что считаешь важным…"></textarea>
+        <p class="answer-error hidden" id="answer-error" role="alert"></p>
         <div class="save-state" id="save-state">Ответ сохраняется автоматически</div>
       </article>
-      <div class="survey-actions">
-        <button class="button secondary" id="prev-button">Назад</button>
-        <button class="text-button" id="skip-button">Пропустить</button>
-        <button class="button primary" id="next-button">Далее <span>→</span></button>
-      </div>
-      <div class="bottom-note">Можно вернуться к любому вопросу. Прогресс сохраняется в этом браузере.</div>
+      <div class="survey-actions"><button class="button secondary" id="prev-button">Назад</button><button class="button primary" id="next-button">Далее <span>→</span></button></div>
+      <div class="bottom-note">Анкета версии 2. Можно вернуться к любому вопросу. Новый прогресс сохраняется отдельно; прежние ответы остаются в браузере.</div>
     </section>
 
     <section id="complete-screen" class="screen hidden centered">
-      <div class="complete-icon">✓</div>
+      <div class="complete-icon" aria-hidden="true">✓</div>
       <div class="eyebrow">ОПРОС ЗАВЕРШЁН</div>
       <h1>Спасибо за <em>откровенность.</em></h1>
       <p class="lead compact" id="complete-summary"></p>
-      <div class="result-panel">
-        <div><strong id="answered-count">0 из 40</strong><small>вопросов с ответами</small></div>
-        <div><strong id="empty-count">0</strong><small>пропущено или оставлено пустыми</small></div>
-      </div>
-      <button class="button primary full" id="download-json">Скачать ответы (.json)</button>
-      <button class="button secondary full" id="copy-json">Скопировать JSON</button>
+      <div class="result-panel"><div><strong id="answered-count">0 из 40</strong><small>вопросов с ответами</small></div><div><strong id="empty-count">0</strong><small>осталось без ответа</small></div></div>
+      <label class="export-label" for="answers-output">Твои ответы для передачи</label>
+      <textarea id="answers-output" rows="7" readonly></textarea>
+      <button class="button primary full" id="copy-answers">Скопировать ответы текстом <span aria-hidden="true">↗</span></button>
+      <p class="micro" id="copy-answers-status" role="status" aria-live="polite"></p>
       <button class="text-button" id="back-home">Вернуться на главную</button>
-      <p class="micro">Сохрани файл и передай его второму участнику самостоятельно. Очистка данных браузера может удалить локальный прогресс.</p>
+      <p class="micro">Передай скопированный текст второму участнику. Ответы сохраняются в этом браузере; очистка данных браузера может удалить локальный прогресс.</p>
     </section>
 
-    <section id="import-screen" class="screen hidden">
+    <section id="import-screen" class="screen hidden import-screen">
       <button class="text-button" id="import-back">← На главную</button>
       <div class="eyebrow">СОВМЕСТНЫЙ АНАЛИЗ</div>
       <h1 class="import-title">Два взгляда.<br><em>Одна беседа.</em></h1>
-      <p class="lead">Добавь JSON-файлы обоих участников. Файлы обрабатываются прямо в браузере и никуда не отправляются.</p>
-      <div class="upload-grid">
-        <label class="upload-card"><span class="upload-letter">A</span><strong>Результат участника A</strong><small id="file-a-name">Выбери JSON-файл</small><input type="file" id="file-a" accept=".json,application/json"></label>
-        <label class="upload-card"><span class="upload-letter">B</span><strong>Результат участника B</strong><small id="file-b-name">Выбери JSON-файл</small><input type="file" id="file-b" accept=".json,application/json"></label>
+      <p class="lead">Вставьте ответы анкеты каждого участника. Удобнее всего скопировать их с экрана завершения: там сохранены номера вопросов и выбранные значения шкал. Ответы обрабатываются только в этом браузере.</p>
+      <div class="answer-grid">
+        <label class="answer-card" for="answers-a"><span class="upload-letter">A</span><strong>Ответы участника A</strong><small>Вставьте полный текст ответов участника A.</small><textarea id="answers-a" rows="12" placeholder="Вставьте сюда скопированные ответы участника A…"></textarea></label>
+        <label class="answer-card" for="answers-b"><span class="upload-letter">B</span><strong>Ответы участника B</strong><small>Вставьте полный текст ответов участника B.</small><textarea id="answers-b" rows="12" placeholder="Вставьте сюда скопированные ответы участника B…"></textarea></label>
       </div>
-      <div class="notice subtle" id="import-status">Загрузи оба файла, чтобы сформировать общий запрос.</div>
-      <button class="button primary full" id="make-prompt" disabled>Создать промпт для ChatGPT</button>
-      <div id="prompt-result" class="hidden">
-        <div class="prompt-head"><strong>Готовый промпт</strong><button class="text-button" id="copy-prompt">Скопировать</button></div>
-        <textarea id="prompt-output" rows="14" readonly></textarea>
-        <p class="micro">Скопируй текст и вставь его в новый диалог ChatGPT. Промпт содержит оба набора ответов.</p>
-      </div>
+      <div class="notice subtle" id="import-status" role="status">Вставьте ответы обоих участников, чтобы создать промпт.</div>
+      <button class="button primary full" id="make-prompt" disabled>Создать промпт для анализа <span aria-hidden="true">↗</span></button>
+      <div id="prompt-result" class="hidden"><div class="prompt-head"><strong>Готовый промпт</strong><button class="text-button" id="copy-prompt">Скопировать</button></div><label class="sr-only" for="prompt-output">Промпт для совместного анализа</label><textarea id="prompt-output" rows="14" readonly></textarea><p class="micro" id="copy-prompt-status" role="status" aria-live="polite"></p><p class="micro">Скопируйте текст и вставьте его в ChatGPT. В промпт войдут ответы обоих участников.</p></div>
     </section>
-
-    <footer><span>relationship insight</span><span>Честность важнее совпадений.</span></footer>
   </main>
-  <script src="app.js"></script>
+
+  <footer class="site-footer"><a href="#home-screen" data-home-target="home-screen">relationship insight</a><span class="footer-message">Честность важнее совпадений.</span><button class="motion-toggle" type="button" aria-label="Приостановить анимацию" aria-pressed="false"><svg class="pause-symbol" aria-hidden="true" viewBox="0 0 20 20"><path d="M7 5v10M13 5v10"/></svg><svg class="play-symbol" aria-hidden="true" viewBox="0 0 20 20"><path d="m7 5 8 5-8 5Z"/></svg><span>Пауза фона</span></button></footer>
+  <script src="app.js?v=wave-1"></script>
+  <script src="site-ui.js?v=wave-1"></script>
 </body>
 </html>
